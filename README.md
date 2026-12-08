@@ -8,6 +8,16 @@
 
 > A list of neat projects made in Bulgaria
 
+## :cloud: Installation
+
+```sh
+# Using npm
+npm install --save made-in-bulgaria
+
+# Using yarn
+yarn add made-in-bulgaria
+```
+
 ## Contents
 
 
@@ -53,7 +63,6 @@
 | 244 | [@mgechev](https://github.com/mgechev)/[**mk.js**](https://github.com/mgechev/mk.js) | Canvas implementation of basic fighting game which allows multiplayer game over the network. | [:arrow_upper_right:](http://mk.mgechev.com/) |
 | 232 | [@krasimir](https://github.com/krasimir)/[**atomus**](https://github.com/krasimir/atomus) | A small utility library for running client-side tests in Node.js environment |  |
 | 188 | [@krasimir](https://github.com/krasimir)/[**webpack-library-star…**](https://github.com/krasimir/webpack-library-starter) | Webpack based boilerplate for producing libraries (Input: ES6, Output: universal library) |  |
-| 162 | [@gflohr](https://github.com/gflohr)/[**e-invoice-eu**](https://github.com/gflohr/e-invoice-eu) | Free and open source tool chain for generating EN16931 conforming e-invoices (Factur-X/ZUGFeRD, UBL, CII, XRechnung) from popular spreadsheet formats or JSON with free and open source software. | [:arrow_upper_right:](https://gflohr.github.io/e-invoice-eu/) |
 | 147 | [@mgechev](https://github.com/mgechev)/[**angular-aop**](https://github.com/mgechev/angular-aop) | Library for aspect-oriented programming with AngularJS. |  |
 | 143 | [@mgechev](https://github.com/mgechev)/[**angular-immutable**](https://github.com/mgechev/angular-immutable) | Simple directive, which allows binding to Immutable.js collections. |  |
 | 135 | [@StanAngeloff](https://github.com/StanAngeloff)/[**zoey**](https://github.com/StanAngeloff/zoey) | Small, customisable and lightweight framework for developing mobile apps. | [:arrow_upper_right:](http://StanAngeloff.github.com/zoey/) |
